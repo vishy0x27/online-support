@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #120C09;
+  --color-espresso: #1A120E;
+  --color-walnut: #3A2418;
+  --color-bronze: #6B4A2E;
+  --color-sandstone: #A88462;
+  --color-champagne: #E0B589;
+  --color-almond: #D5C4AE;
+  --color-parchment: #FAF7F2;
+  --color-slate-ink: #4A4A46;
+
+  --font-serif: "Playfair Display", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #120C09;
+    color: #1A120E;
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+@keyframes pulseWave {
+  0% {
+    stroke-dashoffset: 320;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-pulse-wave {
+  stroke-dasharray: 320;
+  stroke-dashoffset: 0;
+  animation: pulseWave 3.6s linear infinite;
+}
+
+@keyframes subtleGlow {
+  0%, 100% {
+    opacity: 0.72;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-champagne-twinkle {
+  animation: subtleGlow 4.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse-wave,
+  .animate-champagne-twinkle,
+  .animate-ping,
+  .animate-pulse {
+    animation: none !important;
+  }
+}

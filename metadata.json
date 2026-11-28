@@ -1,0 +1,6 @@
+{
+  "name": "AURELIA",
+  "description": "A luxury digital companion and consent-first connected elder-care platform linking Senior Citizens, Adult Family Members, and Geriatric Clinics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
