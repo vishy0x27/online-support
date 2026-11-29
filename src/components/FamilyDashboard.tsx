@@ -44,10 +44,10 @@ function AccessPausedCard({
             Access Paused by Senior
           </p>
           <h3 className="mt-1 font-serif text-xl font-medium text-[#1A120E]">
-            Margaret has paused {sectionTitle} sharing.
+            Meera has paused {sectionTitle} sharing.
           </h3>
           <p className="mt-1.5 max-w-lg text-sm leading-relaxed text-[#4A4A46]">
-            Under Digital Companion&apos;s sovereign consent design, family portals never override paused permissions. This section will return automatically if Margaret chooses to resume sharing.
+            Under Digital Companion&apos;s sovereign consent design, family portals never override paused permissions. This section will return automatically if Meera chooses to resume sharing.
           </p>
         </div>
       </div>
@@ -155,24 +155,24 @@ export function FamilyDashboard({
               {!imgError ? (
                 <img
                   src={ASSETS.margaretPortrait}
-                  alt="Margaret Vance profile"
+                  alt="Meera Sharma profile"
                   referrerPolicy="no-referrer"
                   onError={() => setImgError(true)}
                   className="h-full w-full object-cover"
                 />
               ) : (
                 <div className="flex h-full w-full items-center justify-center font-serif text-lg text-[#FAF7F2]">
-                  MV
+                  MS
                 </div>
               )}
             </div>
             <div>
               <p className="text-xs font-medium text-[#6B4A2E]">
-                Family Circle Portal · Julian Vance · Circle Code{' '}
+                Family Circle Portal · Rohan Sharma · Circle Code{' '}
                 <span className="font-mono">{state.circleCode}</span> · Fictional Prototype Data
               </p>
               <h1 className="mt-1 font-serif text-3xl font-medium text-[#1A120E] sm:text-4xl">
-                Margaret Vance&apos;s Daily Summary
+                Meera Sharma&apos;s Daily Summary
               </h1>
             </div>
           </div>
@@ -205,7 +205,7 @@ export function FamilyDashboard({
             role="alert"
             className="mt-6 rounded-2xl border border-[#8B261D]/45 bg-[#8B261D]/10 p-5 text-sm text-[#701D16]"
           >
-            <strong>Simulated SOS Alert Active:</strong> Margaret triggered a prototype SOS check-in at{' '}
+            <strong>Simulated SOS Alert Active:</strong> Meera triggered a prototype SOS check-in at{' '}
             {state.lastSosTriggeredAt}. Clear it from the Senior Dashboard.
           </div>
         )}
@@ -356,7 +356,7 @@ export function FamilyDashboard({
                       viewBox={`0 0 ${chartWidth} ${chartHeight}`}
                       className="h-44 w-full min-w-[360px]"
                       role="img"
-                      aria-label={`7-day ${metric} trend chart for Margaret Vance`}
+                      aria-label={`7-day ${metric} trend chart for Meera Sharma`}
                     >
                       <defs>
                         <linearGradient id="trendAreaFill" x1="0" y1="0" x2="0" y2="1">
@@ -609,8 +609,8 @@ export function FamilyDashboard({
                     className="mt-1.5 h-11 w-full rounded-xl border border-white/15 bg-[#120C09] px-3 text-sm text-[#FAF7F2] focus:border-[#E0B589] focus:outline-none"
                   >
                     <option value="Dr. Priya Kapoor, MD">Dr. Priya Kapoor, MD</option>
-                    <option value="Hannah Lindqvist, RN">Hannah Lindqvist, RN</option>
-                    <option value="Dr. Marcus Thorne, MD">Dr. Marcus Thorne, MD</option>
+                    <option value="Kavita Nair, RN">Kavita Nair, RN</option>
+                    <option value="Dr. Vikram Mehta, MD">Dr. Vikram Mehta, MD</option>
                   </select>
                 </div>
 

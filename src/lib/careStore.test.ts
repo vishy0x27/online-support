@@ -82,11 +82,11 @@ test('hydration, steps, and appointment booking update state predictably', () =>
   state = aureliaReducer(state, { type: 'ADD_STEPS', delta: 500 });
   state = aureliaReducer(state, {
     type: 'ADD_APPOINTMENT',
-    actor: 'Julian Vance (Family)',
+    actor: 'Rohan Sharma (Family)',
     role: 'family',
     appointment: {
       patientId: 'AUR-408',
-      patientLabel: 'Margaret Vance (AUR-408)',
+      patientLabel: 'Meera Sharma (AUR-408)',
       clinician: 'Dr. Priya Kapoor, MD',
       specialty: 'Medication Review',
       date: '2026-12-18',

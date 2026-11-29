@@ -91,14 +91,14 @@ export function SeniorDashboard({
               {!imgError ? (
                 <img
                   src={ASSETS.margaretPortrait}
-                  alt="Margaret Vance portrait"
+                  alt="Meera Sharma portrait"
                   referrerPolicy="no-referrer"
                   onError={() => setImgError(true)}
                   className="h-full w-full object-cover"
                 />
               ) : (
                 <div className="flex h-full w-full items-center justify-center font-serif text-xl text-[#FAF7F2]">
-                  MV
+                  MS
                 </div>
               )}
             </div>
@@ -107,7 +107,7 @@ export function SeniorDashboard({
                 Senior Companion Portal · Fictional Prototype Data · Record {primary.id}
               </p>
               <h1 className="mt-1 font-serif text-3xl font-medium text-[#1A120E] sm:text-4xl">
-                Good morning, Margaret.
+                Good morning, Meera.
               </h1>
             </div>
           </div>
@@ -143,7 +143,7 @@ export function SeniorDashboard({
                 Simulated Emergency Alert Sent ({state.lastSosTriggeredAt})
               </p>
               <p className="mt-1 text-sm text-[#4A4A46]">
-                Your Circle of Care (Julian, Elena, and Dr. Kapoor) has been notified in this demo simulation.
+                Your Circle of Care (Rohan, Ananya, and Dr. Kapoor) has been notified in this demo simulation.
               </p>
             </div>
             <button
@@ -235,7 +235,7 @@ export function SeniorDashboard({
                 <Sparkles className="h-6 w-6 shrink-0 text-[#E0B589]" />
                 <div>
                   <p className="font-serif text-xl font-medium">
-                    Wonderful work today, Margaret!
+                    Wonderful work today, Meera!
                   </p>
                   <p className="mt-0.5 text-sm text-[#D5C4AE]">
                     All {adherence.total} daily medications and gentle routines are complete.
@@ -422,7 +422,7 @@ export function SeniorDashboard({
                 Control what your family can view.
               </h2>
               <p className="mt-1.5 max-w-2xl text-sm text-[#D5C4AE]">
-                Turning any switch off immediately pauses that section on Julian&apos;s Family Dashboard with a calm, respectful notice.
+                Turning any switch off immediately pauses that section on Rohan&apos;s Family Dashboard with a calm, respectful notice.
               </p>
             </div>
             <button
@@ -508,7 +508,7 @@ export function SeniorDashboard({
               Emergency SOS Simulation
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-[#D5C4AE]">
-              This prototype simulates alerting your Circle of Care—Julian Vance (JV), Elena Vance (EV), and Dr. Priya Kapoor (Dr. K)—and logs the alert in the Clinic Audit trail. No real 911 or phone call is placed.
+              This prototype simulates alerting your Circle of Care—Rohan Sharma (RS), Ananya Sharma (AS), and Dr. Priya Kapoor (Dr. K)—and logs the alert in the Clinic Audit trail. No real emergency call is placed.
             </p>
 
             <div className="mt-6 flex flex-col gap-3">

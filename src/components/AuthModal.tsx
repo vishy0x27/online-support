@@ -19,22 +19,22 @@ const DEMO_ROLES: {
 }[] = [
   {
     role: 'senior',
-    name: 'Margaret Vance',
-    phone: '+1 (415) 555-0148',
+    name: 'Meera Sharma',
+    phone: '+91 98201 44108',
     title: 'Senior Portal',
-    detail: 'Margaret Vance · Large accessible view & Privacy Dock',
+    detail: 'Meera Sharma · Large accessible view & Privacy Dock',
   },
   {
     role: 'family',
-    name: 'Julian Vance',
-    phone: '+1 (415) 555-0192',
+    name: 'Rohan Sharma',
+    phone: '+91 98201 44192',
     title: 'Family Portal',
-    detail: 'Julian Vance · Live wellness summary & visit booking',
+    detail: 'Rohan Sharma · Live wellness summary & visit booking',
   },
   {
     role: 'clinic',
     name: 'Dr. Priya Kapoor, MD',
-    phone: '+1 (415) 555-0174',
+    phone: '+91 98201 44174',
     title: 'Clinic Portal',
     detail: 'Dr. Priya Kapoor · De-identified roster AUR-408 / AUR-409',
   },
@@ -42,7 +42,7 @@ const DEMO_ROLES: {
 
 export function AuthModal({ isOpen, mode, onClose, onAuthenticated }: AuthModalProps) {
   const [selectedRole, setSelectedRole] = useState<UserRole>('senior');
-  const [phone, setPhone] = useState('+1 (415) 555-0148');
+  const [phone, setPhone] = useState('+91 98201 44108');
   const [otp, setOtp] = useState('');
   const [step, setStep] = useState<'phone' | 'otp'>('phone');
   const [error, setError] = useState<string | null>(null);
@@ -143,7 +143,7 @@ export function AuthModal({ isOpen, mode, onClose, onAuthenticated }: AuthModalP
                   type="tel"
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
-                  placeholder="+1 (415) 555-0192"
+                  placeholder="+91 98201 44192"
                   className="h-11 w-full rounded-xl border border-white/15 bg-[#120C09] pl-10 pr-4 text-sm text-[#FAF7F2] placeholder:text-[#A88462]/60 focus:border-[#E0B589] focus:outline-none"
                 />
               </div>

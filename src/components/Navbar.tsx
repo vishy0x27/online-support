@@ -12,8 +12,8 @@ interface NavbarProps {
 
 const PORTAL_OPTIONS: { id: PortalView; label: string; subtitle: string }[] = [
   { id: 'landing', label: 'Landing Overview', subtitle: 'Editorial Showcase' },
-  { id: 'senior', label: 'Senior Portal', subtitle: 'Margaret Vance · Large UI' },
-  { id: 'family', label: 'Family Portal', subtitle: 'Julian Vance · Live Summary' },
+  { id: 'senior', label: 'Senior Portal', subtitle: 'Meera Sharma · Large UI' },
+  { id: 'family', label: 'Family Portal', subtitle: 'Rohan Sharma · Live Summary' },
   { id: 'clinic', label: 'Clinic Portal', subtitle: 'Dr. Kapoor · AUR-408' },
 ];
 

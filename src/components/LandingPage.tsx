@@ -270,7 +270,7 @@ export function LandingPage({
                     Live summaries without intrusive check-in calls.
                   </h3>
                   <p className="mt-3 text-sm leading-relaxed text-[#D5C4AE]">
-                    Glance at 7-day resting trends, send a quiet heart tap, and book upcoming clinic appointments—automatically respecting every permission Margaret chooses to share or pause.
+                    Glance at 7-day resting trends, send a quiet heart tap, and book upcoming clinic appointments—automatically respecting every permission Meera chooses to share or pause.
                   </p>
                 </div>
 
@@ -422,7 +422,7 @@ export function LandingPage({
                   Seniors own 100% of their story. Always.
                 </h2>
                 <p className="mt-5 max-w-xl text-base leading-relaxed text-[#D5C4AE]">
-                  Care should never feel like surveillance. Inside the Senior Privacy Dock, Margaret controls independent switches for Vitals, Medications, and Appointments. Family members cannot override or bypass paused permissions—ever.
+                  Care should never feel like surveillance. Inside the Senior Privacy Dock, Meera controls independent switches for Vitals, Medications, and Appointments. Family members cannot override or bypass paused permissions—ever.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-3.5">

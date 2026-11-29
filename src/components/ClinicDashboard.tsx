@@ -329,7 +329,7 @@ export function ClinicDashboard({
                   </h2>
                   <p className="mt-1 text-xs text-[#4A4A46]">
                     {selectedPatient.isPrimaryDemo
-                      ? 'Changes saved to AUR-408 propagate immediately to Margaret’s Senior Dashboard, Family Portal, and the Hero 3D Glass Slate.'
+                      ? 'Changes saved to AUR-408 propagate immediately to Meera’s Senior Dashboard, Family Portal, and the Hero 3D Glass Slate.'
                       : 'Updates persist locally and append a timestamped entry to the Audit Log.'}
                   </p>
                 </div>

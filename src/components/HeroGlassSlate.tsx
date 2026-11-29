@@ -233,14 +233,14 @@ export function HeroGlassSlate({
                   {!imgError ? (
                     <img
                       src={ASSETS.margaretPortrait}
-                      alt="Margaret Vance, Senior Companion portrait"
+                      alt="Meera Sharma, Senior Companion portrait"
                       referrerPolicy="no-referrer"
                       onError={() => setImgError(true)}
                       className="h-full w-full object-cover"
                     />
                   ) : (
                     <div className="flex h-full w-full items-center justify-center font-serif text-base text-[#FAF7F2]">
-                      MV
+                      MS
                     </div>
                   )}
                 </div>
@@ -253,7 +253,7 @@ export function HeroGlassSlate({
                     <span className="text-[11px] font-medium text-emerald-300">Live Check-In</span>
                   </div>
                   <p className="mt-0.5 text-sm font-medium text-[#FAF7F2] leading-snug">
-                    Margaret&apos;s Status: {state.wellnessStatus}
+                    Meera&apos;s Status: {state.wellnessStatus}
                   </p>
                 </div>
               </div>
@@ -268,7 +268,7 @@ export function HeroGlassSlate({
                   e.stopPropagation();
                   onIncrementHeart();
                 }}
-                aria-label={`Send warm heart reaction to Margaret (${state.heartReactions} sent)`}
+                aria-label={`Send warm heart reaction to Meera (${state.heartReactions} sent)`}
                 className="inline-flex items-center gap-1.5 rounded-full border border-[#E0B589]/35 bg-[#E0B589]/12 px-2.5 py-1 text-xs font-medium text-[#FAF7F2] hover:bg-[#E0B589]/25 active:scale-95 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E0B589]"
               >
                 <Heart className="h-3.5 w-3.5 fill-[#E0B589] text-[#E0B589]" />
@@ -419,8 +419,8 @@ export function HeroGlassSlate({
 
             <div className="my-3.5 flex items-center gap-3">
               {[
-                { initials: 'JV', label: 'Julian Vance · Son' },
-                { initials: 'EV', label: 'Elena Vance · Daughter' },
+                { initials: 'RS', label: 'Rohan Sharma · Son' },
+                { initials: 'AS', label: 'Ananya Sharma · Daughter' },
                 { initials: 'Dr. K', label: 'Dr. Priya Kapoor · MD' },
               ].map((member) => (
                 <div key={member.initials} className="relative flex flex-col items-center">

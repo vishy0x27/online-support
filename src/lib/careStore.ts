@@ -8,7 +8,7 @@ import type {
   VitalsSnapshot,
 } from '../types/aurelia';
 
-export const STORAGE_KEY = 'aurelia_prototype_state_v1';
+export const STORAGE_KEY = 'digital_companion_state_v2';
 export const DEMO_OTP = '123456';
 
 export function formatCurrentTime(): string {
@@ -36,7 +36,7 @@ export function validateMobileNumber(raw: string): { valid: boolean; cleaned: st
     return {
       valid: false,
       cleaned: digits,
-      error: 'Enter a valid 10-digit mobile number (e.g. +1 415 555 0192).',
+      error: 'Enter a valid 10-digit mobile number (e.g. +91 98201 44192).',
     };
   }
   return { valid: true, cleaned: digits };
@@ -103,7 +103,7 @@ export function createInitialState(): AureliaState {
   return {
     session: null,
     circleCode: 'AUR-LINK-8842',
-    seniorName: 'Margaret Vance',
+    seniorName: 'Meera Sharma',
     primaryPatientId: 'AUR-408',
     wellnessStatus: 'Rested & Active',
     heartReactions: 12,
@@ -218,7 +218,7 @@ export function createInitialState(): AureliaState {
       {
         id: 'apt-1',
         patientId: 'AUR-408',
-        patientLabel: 'Margaret Vance (AUR-408)',
+        patientLabel: 'Meera Sharma (AUR-408)',
         clinician: 'Dr. Priya Kapoor, MD',
         specialty: 'Geriatric Cardiology Review',
         date: '2026-12-03',
@@ -231,8 +231,8 @@ export function createInitialState(): AureliaState {
       {
         id: 'apt-2',
         patientId: 'AUR-408',
-        patientLabel: 'Margaret Vance (AUR-408)',
-        clinician: 'Hannah Lindqvist, RN',
+        patientLabel: 'Meera Sharma (AUR-408)',
+        clinician: 'Kavita Nair, RN',
         specialty: 'Gentle Mobility Check-In',
         date: '2026-12-11',
         time: '2:00 PM',
@@ -281,7 +281,7 @@ export function createInitialState(): AureliaState {
         role: 'senior',
         category: 'consent',
         patientId: 'AUR-408',
-        summary: 'Confirmed sovereign consent active for Circle of Care (JV, EV, Dr. K).',
+        summary: 'Confirmed sovereign consent active for Circle of Care (RS, AS, Dr. K).',
       },
     ],
     sosActive: false,
@@ -540,7 +540,7 @@ export function aureliaReducer(state: AureliaState, action: AureliaAction): Aure
           role: 'senior',
           category: 'sos',
           patientId: state.primaryPatientId,
-          summary: 'Simulated Emergency SOS alert sent to Circle of Care (JV, EV, Dr. K).',
+          summary: 'Simulated Emergency SOS alert sent to Circle of Care (RS, AS, Dr. K).',
         }),
       };
     }

@@ -93,12 +93,12 @@ export default function App() {
         {activePortal === 'family' && (
           <FamilyDashboard
             state={state}
-            onIncrementHeart={() => dispatch({ type: 'INCREMENT_HEART', actor: 'Julian Vance' })}
+            onIncrementHeart={() => dispatch({ type: 'INCREMENT_HEART', actor: 'Rohan Sharma' })}
             onBookAppointment={(appointment) =>
               dispatch({
                 type: 'ADD_APPOINTMENT',
                 appointment,
-                actor: 'Julian Vance (Family)',
+                actor: 'Rohan Sharma (Family)',
                 role: 'family',
               })
             }

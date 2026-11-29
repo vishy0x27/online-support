@@ -21,7 +21,7 @@ const LEGAL_COPY: Record<LegalTopic, { title: string; subtitle: string; body: st
     subtitle: 'Interactive product demonstration',
     body: [
       'This Digital Companion web experience is a self-contained functional prototype illustrating connected workflows between Senior Citizens, Adult Family Members, and Geriatric Clinics.',
-      'Demo authentication uses a simulated verification code (123456) and pre-populated fictional personas (Margaret Vance, Julian Vance, and Dr. Priya Kapoor). You may reset all demo records at any time.',
+      'Demo authentication uses a simulated verification code (123456) and pre-populated fictional personas (Meera Sharma, Rohan Sharma, and Dr. Priya Kapoor). You may reset all demo records at any time.',
     ],
   },
   medical: {
