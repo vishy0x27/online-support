@@ -157,6 +157,9 @@ export default function App() {
               </button>
             </div>
           </div>
+          <p className="mt-4 border-t border-white/10 pt-4 text-center text-xs tracking-wide text-[#D5C4AE]/80">
+            made with love by Vishesh
+          </p>
         </footer>
       )}
 

@@ -529,6 +529,9 @@ export function LandingPage({
             <span>© {new Date().getFullYear()} Digital Companion. Fictional Prototype Demonstration.</span>
             <span>Zero external telemetry · Local browser persistence</span>
           </div>
+          <p className="mt-5 text-center text-xs tracking-wide text-[#D5C4AE]/80">
+            made with love by Vishesh
+          </p>
         </div>
       </footer>
     </div>
